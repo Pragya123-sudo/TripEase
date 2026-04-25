@@ -1,0 +1,50 @@
+.about-container {
+  background: linear-gradient(135deg, #f8f9fc, #e3f2fd);
+  min-height: 100vh;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: white;
+  padding: 80px 20px;
+}
+
+.about-hero h1 {
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.about-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+}
+
+.about-card h3 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.goal-card ul {
+  padding-left: 18px;
+}
+
+.goal-card li {
+  margin-bottom: 8px;
+}
+
+.why-choose-section {
+  background: #ffffff;
+}
+
+.why-choose-section h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+}

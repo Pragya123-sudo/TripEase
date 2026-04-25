@@ -1,0 +1,96 @@
+/* Background */
+.admin-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  padding: 40px 15px;
+}
+
+/* Card */
+.admin-card {
+  display: flex;
+  width: 850px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+/* Left Side */
+.admin-left {
+  flex: 1;
+  background: linear-gradient(135deg, #2e59d9, #17a673);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.admin-left img {
+  width: 80%;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.admin-left h3 {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.admin-left p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Right Side */
+.admin-right {
+  flex: 1;
+  padding: 40px;
+}
+
+/* Inputs */
+.custom-input {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.custom-input:focus {
+  box-shadow: none;
+  border-color: #4e73df;
+}
+
+/* Button */
+.custom-btn {
+  background-color: #4e73df;
+  border: none;
+  padding: 10px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: #2e59d9;
+}
+
+/* Small Text */
+.small-text {
+  color: #666;
+  cursor: pointer;
+}
+
+.small-text:hover {
+  color: #4e73df;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-card {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .admin-left {
+    display: none;
+  }
+}

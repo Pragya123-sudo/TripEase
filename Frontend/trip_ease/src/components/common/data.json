@@ -1,0 +1,324 @@
+ [
+  {
+  "Delhi": {
+    "red fort": {
+      "name": "Red Fort",
+      "description": "Red Fort is a historic Mughal fortress built by Emperor Shah Jahan, known for its massive red sandstone walls and national importance. It is a UNESCO World Heritage Site and a symbol of India’s rich history.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730373510-51b7fcf2ff52?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "india gate": {
+      "name": "India Gate",
+      "description": "India Gate is a war memorial dedicated to Indian soldiers who died in World War I. Surrounded by lush gardens, it is a popular spot for evening walks and gatherings.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730429201-381b71f61427?q=80&w=927&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "qutub minar": {
+      "name": "Qutub Minar",
+      "description": "Qutub Minar is the tallest brick minaret in the world and a UNESCO World Heritage Site. It showcases Indo-Islamic Afghan architecture and attracts tourists from across the globe.",
+      "image": "https://images.unsplash.com/photo-1667849521212-e9843b89f322?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "lotus temple": {
+      "name": "Lotus Temple",
+      "description": "Lotus Temple is a Baháʼí House of Worship known for its unique lotus-shaped design. It is open to people of all religions and offers a peaceful environment for meditation.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730355701-06a022eb69cd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "akshardham": {
+      "name": "Akshardham Temple",
+      "description": "Akshardham Temple is a grand Hindu temple complex known for its stunning architecture, exhibitions, and cultural shows. It represents traditional Indian art and spirituality.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730447144-a2f7257e4a1f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "humayun tomb": {
+      "name": "Humayun's Tomb",
+      "description": "Humayun's Tomb is a magnificent Mughal garden tomb and a UNESCO World Heritage Site. It inspired the design of the Taj Mahal and reflects Persian-style architecture.",
+      "image": "https://plus.unsplash.com/premium_photo-1697729555861-e406b4989ee1?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  }},
+    {
+  "Mumbai": {
+    "gateway of india": {
+      "name": "Gateway of India",
+      "description": "Gateway of India is an iconic monument overlooking the Arabian Sea. Built during the British era, it is one of Mumbai’s most famous landmarks and a major tourist attraction.",
+      "image": "https://images.unsplash.com/photo-1582477795644-d2b3348c0e75?q=80&w=1160&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "marine drive": {
+      "name": "Marine Drive",
+      "description": "Marine Drive is a scenic coastal road also known as the Queen’s Necklace. It offers beautiful sunset views and is a favorite spot for locals and tourists.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730187262-0ea7b62f0e9e?q=80&w=775&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "juhu beach": {
+      "name": "Juhu Beach",
+      "description": "Juhu Beach is one of the most popular beaches in Mumbai, known for its lively atmosphere, street food, and beautiful sunsets.",
+      "image": "https://images.unsplash.com/photo-1710144481132-b1702639d4e7?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "haji ali": {
+      "name": "Haji Ali Dargah",
+      "description": "Haji Ali Dargah is a famous mosque and tomb located on an islet in the Arabian Sea. It is connected to the city by a narrow causeway and visited by people of all faiths.",
+      "image": "https://images.unsplash.com/photo-1718528199913-3941c647bd91?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "elephanta caves": {
+      "name": "Elephanta Caves",
+      "description": "Elephanta Caves are ancient rock-cut caves dedicated to Lord Shiva, located on Elephanta Island. They are a UNESCO World Heritage Site known for their sculptures.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730348607-38bab9f149bd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "siddhivinayak": {
+      "name": "Siddhivinayak Temple",
+      "description": "Siddhivinayak Temple is one of the most famous temples in Mumbai dedicated to Lord Ganesha. It attracts thousands of devotees every day.",
+      "image": "https://media.istockphoto.com/id/1385690672/photo/siddhi-vinayak-darshan-at-siddhi-vinayak-temple-in-mumbai-india.jpg?s=1024x1024&w=is&k=20&c=nKGwssq-UGSc3c941p_dyZzO99HJtyiA1_2lOJSpHcM="
+    }
+  }
+},
+ {
+  "Lucknow": {
+    "bara imambara": {
+      "name": "Bara Imambara",
+      "description": "Bara Imambara is a magnificent 18th-century architectural landmark built by Nawab Asaf-ud-Daula. It is famous for its huge central hall, one of the largest arched constructions without support beams, and the intriguing Bhool Bhulaiya labyrinth that offers a unique maze-like experience for visitors.",
+      "image": "https://images.pexels.com/photos/3581364/pexels-photo-3581364.jpeg"
+    },
+    "chota imambara": {
+      "name": "Chota Imambara",
+      "description": "Chota Imambara, also known as the Palace of Lights, is a beautifully decorated historical monument featuring elegant chandeliers, detailed interiors, and a peaceful ambiance. It becomes especially attractive during festivals when it is illuminated with lights.",
+      "image": "https://media.istockphoto.com/id/154067371/photo/imambara-lucknow.jpg?s=1024x1024&w=is&k=20&c=cg14BqUFRSweuMc3Apk7RS9nluP-NBPKPwTTV7PITp0="
+    },
+    "rumi darwaza": {
+      "name": "Rumi Darwaza",
+      "description": "Rumi Darwaza is a grand gateway built in 1784 and is considered one of the finest examples of Awadhi architecture. Standing about 60 feet tall, it serves as a symbol of Lucknow’s rich cultural and historical heritage.",
+      "image": "https://images.unsplash.com/photo-1739621088150-66e17b2c75fd?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "hazratganj": {
+      "name": "Hazratganj Market",
+      "description": "Hazratganj is the central shopping and entertainment hub of Lucknow, known for its colonial-era buildings, modern stores, cafes, and vibrant street life. It is a perfect place to experience the city's culture and lifestyle.",
+      "image": "https://images.pexels.com/photos/264636/pexels-photo-264636.jpeg"
+    },
+    "ambedkar park": {
+      "name": "Ambedkar Memorial Park",
+      "description": "Ambedkar Memorial Park is a large and well-maintained park built with red sandstone, featuring grand statues, wide pathways, and impressive architecture. It is a popular spot for evening walks, relaxation, and photography.",
+      "image": "https://media.istockphoto.com/id/640141038/photo/ambedkar-memorial-park-in-lucknow-uttar-pradesh-india.jpg?s=1024x1024&w=is&k=20&c=Dqha1wz1qu1iZVpwp8FnXl3Nc-Z5yahdI0JInnseLwg="
+    },
+    "residency": {
+      "name": "The Residency",
+      "description": "The Residency is a historic site consisting of the remains of a British complex destroyed during the Revolt of 1857. It offers visitors a quiet atmosphere along with deep historical significance and well-preserved ruins.",
+      "image": "https://plus.unsplash.com/premium_photo-1697730410005-1d916de26345?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    "janeshwar mishra park": {
+      "name": "Janeshwar Mishra Park",
+      "description": "Janeshwar Mishra Park is one of the largest parks in Asia, featuring expansive green spaces, jogging and cycling tracks, lakes, and modern landscaping. It is an ideal destination for outdoor activities and relaxation.",
+      "image": "https://media.istockphoto.com/id/2208941605/photo/rashtriya-dalit-prerna-sthal-also-known-as-ambedkar-park-is-a-famous-tourism-spot-located-in.jpg?s=1024x1024&w=is&k=20&c=SPsvazAxWNFExZwZaeZLsrSCYPZwCU2r6yUzkZoTW_w="
+    },
+  "dilkusha kothi": {
+    "name": "Dilkusha Kothi",
+    "description": "Dilkusha Kothi is an 18th-century historical ruin built in European style architecture. It once served as a hunting lodge and played a significant role during the Revolt of 1857, offering a glimpse into Lucknow’s colonial past.",
+    "image": "https://media.istockphoto.com/id/1047693532/photo/the-british-residency.jpg?s=1024x1024&w=is&k=20&c=mexDajDYCX3GmqOfMxzmShngaTlL4raFIowVZOEaq4k="
+  },
+  "gomti riverfront": {
+    "name": "Gomti Riverfront",
+    "description": "Gomti Riverfront is a modern recreational area along the Gomti River featuring walking tracks, gardens, fountains, and scenic views. It is a popular spot for evening strolls, photography, and enjoying the peaceful riverside atmosphere.",
+    "image": "https://images.unsplash.com/photo-1598874399417-de43bd86df02?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+  }
+  }
+},
+  {
+    "Kolkata": {
+      "howrah bridge": {
+        "name": "Howrah Bridge",
+        "description": "An iconic bridge over the Hooghly River and one of the busiest cantilever bridges in the world.",
+        "image": "https://plus.unsplash.com/premium_photo-1675122316755-d9a7e308a7f4?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "victoria memorial": {
+        "name": "Victoria Memorial",
+        "description": "A grand marble monument dedicated to Queen Victoria, surrounded by beautiful gardens.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730414399-3d4d9ada98bd?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "dakshineswar temple": {
+        "name": "Dakshineswar Temple",
+        "description": "A famous temple dedicated to Goddess Kali on the banks of the Hooghly River.",
+        "image": "https://images.unsplash.com/photo-1751216966947-b960bd1c58f6?q=80&w=1031&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "kalighat temple": {
+        "name": "Kalighat Temple",
+        "description": "One of the 51 Shakti Peethas, dedicated to Goddess Kali.",
+        "image": "https://media.istockphoto.com/id/1189097221/photo/travel-in-india.jpg?s=1024x1024&w=is&k=20&c=bqMadmJggTtM41MfmnAjQL6M60EhyC8BJhz4uKJuTyA="
+      },
+      "eco park": {
+        "name": "Eco Park",
+        "description": "A large urban park with lakes, gardens, and recreational activities.",
+        "image": "https://images.unsplash.com/photo-1583595104926-99792d6a9420?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "park street": {
+        "name": "Park Street",
+        "description": "A lively street known for restaurants, nightlife, and colonial charm.",
+        "image": "https://images.unsplash.com/photo-1709435739782-5e1d7002b609?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      }
+    }
+  },
+  {
+    "Chennai": {
+      "marina beach": {
+        "name": "Marina Beach",
+        "description": "One of the longest urban beaches in the world, famous for sunrise views.",
+        "image": "https://plus.unsplash.com/premium_photo-1661962355847-9d03ce8bc740?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "kapaleeshwarar temple": {
+        "name": "Kapaleeshwarar Temple",
+        "description": "A colorful Dravidian-style temple dedicated to Lord Shiva.",
+        "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "fort st george": {
+        "name": "Fort St. George",
+        "description": "The first British fortress in India, now a museum.",
+        "image": "https://plus.unsplash.com/premium_photo-1733342411827-2dc67d9dfeb9?q=80&w=904&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "santhome cathedral": {
+        "name": "Santhome Cathedral",
+        "description": "A beautiful church built over the tomb of Saint Thomas.",
+        "image": "https://images.unsplash.com/photo-1664204243190-5f68f4e2e1fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Q2hlbm5haSUyMFNhbnRob21lJTIwQ2F0aGVkcmFsfGVufDB8fDB8fHww"
+      },
+      "besant nagar beach": {
+        "name": "Besant Nagar Beach",
+        "description": "A peaceful beach also known as Elliot’s Beach.",
+        "image": "https://images.unsplash.com/photo-1729349016368-900d679c7f4f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Q2hlbm5haSUyMEJlc2FudCUyME5hZ2FyJTIwQmVhY2h8ZW58MHx8MHx8fDA%3D"
+      },
+      "guindy park": {
+        "name": "Guindy National Park",
+        "description": "A protected area with wildlife and greenery inside the city.",
+        "image": "https://media.istockphoto.com/id/971295600/photo/wide-view-of-green-garden-with-grass-trees-plants-and-shadows.jpg?s=1024x1024&w=is&k=20&c=V_vXyA9ZIizlftt9HfQOIcoE8uEKCaadJLdSCrE4zDw="
+      }
+    }
+  },
+  {
+    "Bangalore": {
+      "lalbagh": {
+        "name": "Lalbagh Botanical Garden",
+        "description": "A historic garden with rare plants and a famous glasshouse.",
+        "image": "https://images.unsplash.com/photo-1652912368832-4d8d7ca041b1?q=80&w=874&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "cubbon park": {
+        "name": "Cubbon Park",
+        "description": "A green oasis ideal for walks and relaxation.",
+        "image": "https://images.unsplash.com/photo-1695551407214-25a5dc6300b8?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "bangalore palace": {
+        "name": "Bangalore Palace",
+        "description": "A royal palace inspired by England’s Windsor Castle.",
+        "image": "https://plus.unsplash.com/premium_photo-1697729606469-027395aadb6f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      "iskcon temple": {
+        "name": "ISKCON Temple",
+        "description": "A modern temple dedicated to Lord Krishna.",
+        "image": "https://media.istockphoto.com/id/1225995548/photo/sri-radha-krishna-iskcon-temple.jpg?s=1024x1024&w=is&k=20&c=GLrAxXO1era6zFqR_t3apC17MLUjcAxODJuf8SN814k="
+      },
+      "nandi hills": {
+        "name": "Nandi Hills",
+        "description": "A scenic hill station near Bangalore known for sunrise views.",
+        "image": "https://images.unsplash.com/photo-1606145005479-747938dfd432?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QmFuZ2Fsb3JlJTIwTmFuZGklMjBIaWxsc3xlbnwwfHwwfHx8MA%3D%3D"
+      },
+      "ulsoor lake": {
+        "name": "Ulsoor Lake",
+        "description": "A beautiful lake ideal for boating and relaxing.",
+        "image": "https://media.istockphoto.com/id/647765980/photo/ulsoor-lake-on-a-winter-morning-bangalore-india.webp?a=1&b=1&s=612x612&w=0&k=20&c=sou0tkqNXHwdRqt9iTWwHkc-668pU5DNnGAEd7vVNrE="
+      }
+    }
+  },
+  {
+    "Hyderabad": {
+      "charminar": {
+        "name": "Charminar",
+        "description": "A historic monument with four grand arches.",
+        "image": "https://images.unsplash.com/photo-1657981630164-769503f3a9a8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8SHlkZXJhYmFkJTIwQ2hhcm1pbmFyfGVufDB8fDB8fHww"
+      },
+      "golconda fort": {
+        "name": "Golconda Fort",
+        "description": "A majestic fort known for its acoustics and history.",
+        "image": "https://images.unsplash.com/photo-1662925725008-acceac88c39c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8SHlkZXJhYmFkJTIwR29sY29uZGElMjBGb3J0fGVufDB8fDB8fHww"
+      },
+      "hussain sagar": {
+        "name": "Hussain Sagar Lake",
+        "description": "A large lake with a Buddha statue in the center.",
+        "image": "https://images.unsplash.com/photo-1712422813106-dfb845a8a7ed?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SHlkZXJhYmFkJTIwSHVzc2FpbiUyMFNhZ2FyJTIwTGFrZXxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      "ramoji film city": {
+        "name": "Ramoji Film City",
+        "description": "The world’s largest film studio complex.",
+        "image": "https://images.unsplash.com/photo-1592116748605-7f71847fe1c4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SHlkZXJhYmFkJTIwUmFtb2ppJTIwRmlsbSUyMENpdHl8ZW58MHx8MHx8fDA%3D"
+      },
+      "birla mandir": {
+        "name": "Birla Mandir",
+        "description": "A beautiful white marble temple.",
+        "image": "https://media.istockphoto.com/id/1353457645/photo/hill-top-birla-temple-white-marble-temple-necklace-road-hyderabad-telangana.jpg?s=1024x1024&w=is&k=20&c=vJbsOIavTj2IetQGFRNFKVo5LseahcS8vb0ok1iQXMc="
+      },
+      "salar jung museum": {
+        "name": "Salar Jung Museum",
+        "description": "One of the largest art museums in India.",
+        "image": "https://images.unsplash.com/photo-1652919197421-49df1892c8d1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8SHlkZXJhYmFkJTIwU2FsYXIlMjBKdW5nJTIwTXVzZXVtfGVufDB8fDB8fHww"
+      }
+    }
+  },
+  {
+    "Jaipur": {
+      "hawa mahal": {
+        "name": "Hawa Mahal",
+        "description": "A unique palace with hundreds of windows.",
+        "image": "https://plus.unsplash.com/premium_photo-1691030924747-0f72ea899871?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8SmFpcHVyJTIwSGF3YSUyME1haGFsfGVufDB8fDB8fHww"
+      },
+      "amber fort": {
+        "name": "Amber Fort",
+        "description": "A grand hilltop fort with stunning views.",
+        "image": "https://images.unsplash.com/photo-1534758607507-754e582adfa4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8SmFpcHVyJTIwQW1iZXIlMjBGb3J0fGVufDB8fDB8fHww"
+      },
+      "city palace": {
+        "name": "City Palace",
+        "description": "A royal residence with museums and courtyards.",
+        "image": "https://plus.unsplash.com/premium_photo-1691031428843-fffcb81cf454?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SmFpcHVyJTIwQ2l0eSUyMFBhbGFjZXxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      "jal mahal": {
+        "name": "Jal Mahal",
+        "description": "A palace located in the middle of Man Sagar Lake.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730286559-98b1a193eef6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SmFpcHVyJTIwSmFsJTIwTWFoYWx8ZW58MHx8MHx8fDA%3D"
+      },
+      "nahargarh fort": {
+        "name": "Nahargarh Fort",
+        "description": "Offers panoramic views of Jaipur city.",
+        "image": "https://images.unsplash.com/photo-1591284080149-58e039950b29?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8SmFpcHVyJTIwTmFoYXJnYXJoJTIwRm9ydHxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      "jantar mantar": {
+        "name": "Jantar Mantar",
+        "description": "An astronomical observatory and UNESCO site.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730309688-cc2a3a573494?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8SmFpcHVyJTIwSmFudGFyJTIwTWFudGFyfGVufDB8fDB8fHww"
+      }
+    }
+  },
+  {
+    "Agra": {
+      "taj mahal": {
+        "name": "Taj Mahal",
+        "description": "One of the Seven Wonders of the World.",
+        "image": "https://plus.unsplash.com/premium_photo-1694475148897-221fb315dc0e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QWdyYSUyMFRhaiUyME1haGFsfGVufDB8fDB8fHww"
+      },
+      "agra fort": {
+        "name": "Agra Fort",
+        "description": "A massive Mughal fort made of red sandstone.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730423778-918fd1dff289?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QWdyYSUyMEFncmElMjBGb3J0fGVufDB8fDB8fHww"
+      },
+      "fatehpur sikri": {
+        "name": "Fatehpur Sikri",
+        "description": "A historic Mughal city and UNESCO site.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730355271-263ac15a2a40?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QWdyYSUyMEZhdGVocHVyJTIwU2lrcml8ZW58MHx8MHx8fDA%3D"
+      },
+      "mehtab bagh": {
+        "name": "Mehtab Bagh",
+        "description": "A garden offering sunset views of Taj Mahal.",
+        "image": "https://plus.unsplash.com/premium_photo-1723600892778-50e1507e0bd4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QWdyYSUyME1laHRhYiUyMEJhZ2h8ZW58MHx8MHx8fDA%3D"
+      },
+      "itmad ud daulah": {
+        "name": "Itmad-ud-Daulah",
+        "description": "Known as Baby Taj for its marble beauty.",
+        "image": "https://plus.unsplash.com/premium_photo-1697730445208-a0df106c2310?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QWdyYSUyMEl0bWFkLXVkLURhdWxhaHxlbnwwfHwwfHx8MA%3D%3D"
+      },
+      "jama masjid": {
+        "name": "Jama Masjid Agra",
+        "description": "A historic mosque built during Mughal era.",
+        "image": "https://media.istockphoto.com/id/692143094/photo/fatehpur-sikri-jama-masjid-mosque-a-classic-red-sandstone-architecture-of-medieval-india.webp?a=1&b=1&s=612x612&w=0&k=20&c=mZ-kMpKKJYC4agbWbVOgLJoYXMiJvzQmt8VBwjeTCxM="
+      }
+    }
+  }
+
+  
+]

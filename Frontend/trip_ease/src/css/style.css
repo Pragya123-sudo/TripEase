@@ -1,0 +1,10 @@
+.main-div{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 100vh;
+    background-color: #F4F4F4;
+}
+*{
+    box-sizing: border-box;
+}

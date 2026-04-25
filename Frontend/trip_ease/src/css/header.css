@@ -1,0 +1,95 @@
+/* Gradient Navbar */
+.luxury-navbar {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  padding: 12px 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+/* Logo */
+.luxury-logo {
+  color: white !important;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.luxury-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Nav Links */
+.luxury-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 18px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Underline animation */
+.luxury-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: white;
+  transition: 0.3s ease;
+}
+
+.luxury-link:hover::after {
+  width: 100%;
+}
+
+.luxury-link:hover {
+  transform: translateY(-2px);
+}
+
+/* ✅ RouteBot Button (Clean Version) */
+.luxury-btn {
+  background: linear-gradient(45deg, #11998e, #38ef7d);
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none !important;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.luxury-btn:hover {
+  background: linear-gradient(45deg, #38ef7d, #11998e);
+  transform: scale(1.05);
+  color: #fff !important;
+}
+
+/* Remove Bootstrap conflict */
+.navbar .luxury-btn {
+  color: #fff !important;
+}
+
+/* Navbar toggler */
+.custom-toggler {
+  border: none;
+}
+
+.custom-toggler:focus {
+  box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .luxury-link {
+    margin-left: 0;
+    padding: 10px 0;
+  }
+
+  .luxury-btn {
+    margin-top: 10px;
+  }
+}
